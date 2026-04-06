@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Logs
+*.log
+
+# IDEs/editors
+.vscode/
+.idea/
+
+# OpenClaw / local scratch
+.tmp/
