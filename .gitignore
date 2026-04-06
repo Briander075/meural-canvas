@@ -10,10 +10,19 @@ venv/
 
 # Logs
 *.log
+logs/
+
+# Runtime / generated
+*.pid
+*.sqlite
+*.db
+state/
+.tmp/
+
+# Local secrets / config overrides
+.env
+.env.*
 
 # IDEs/editors
 .vscode/
 .idea/
-
-# OpenClaw / local scratch
-.tmp/
